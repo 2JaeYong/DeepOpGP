@@ -1,0 +1,10 @@
+torch
+gpytorch
+pytorch-wavelets
+numpy
+scipy
+matplotlib
+cartopy
+jupyter
+tqdm
+pillow

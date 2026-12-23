@@ -1,0 +1,4 @@
+{
+  "max_diagonal_abs_error": 2.261251211166382e-06,
+  "definition": "latent posterior covariance; likelihood observation noise excluded"
+}

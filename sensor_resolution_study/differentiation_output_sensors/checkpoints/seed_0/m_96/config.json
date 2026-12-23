@@ -1,0 +1,11 @@
+{
+  "data": "/home/jaeyonglee/Documents/JaeyongLee/ing/05_DeepOpGP_github_final_check/sensor_resolution_study/differentiation_output_sensors/data/seed_0_m_96.pt",
+  "output_dir": "/home/jaeyonglee/Documents/JaeyongLee/ing/05_DeepOpGP_github_final_check/sensor_resolution_study/differentiation_output_sensors/checkpoints/seed_0/m_96",
+  "gpu": 0,
+  "seed": 0,
+  "noise_level": 0.05,
+  "epochs": 1200,
+  "lr": 0.1,
+  "scheduler_step": 50,
+  "scheduler_gamma": 0.75
+}
